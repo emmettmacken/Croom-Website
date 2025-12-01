@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knee Replacement - Patient Education</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+
+  <style>
+    .stage-menu {
+      max-width: 900px;
+      margin: 2rem auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+
+    .stage-button {
+      background-color: #005ea5;
+      color: white;
+      padding: 1rem;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .stage-button:hover {
+      background-color: #004a84;
+    }
+
+    .stage-section {
+      display: none;
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .stage-section.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1>Knee Replacement</h1>
+    <p>Supporting you through every stage of your journey</p>
+  </header>
+
+  <nav class="nav">
+    <a href="../index.html">Home</a>
+    <a href="hip.html">Hip Replacement</a>
+    <a href="shoulder.html">Shoulder Replacement</a>
+  </nav>
+
+  <main class="hero">
+    <h2>What is a Knee Replacement?</h2>
+    <p>
+      Knee replacement surgery removes damaged parts of the knee and replaces 
+      them with artificial parts to relieve pain and improve movement.
+    </p>
+    <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=Cw-xTwsbFJoaFUHA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
+  </main>
+
+  <!-- Clickable stage menu -->
+  <div class="stage-menu">
+    <div class="stage-button" onclick="showStage('opd')">OPD</div>
+    <div class="stage-button" onclick="showStage('poa')">POA</div>
+    <div class="stage-button" onclick="showStage('admission')">Admission</div>
+    <div class="stage-button" onclick="showStage('discharge')">Discharge</div>
+  </div>
+
+  <!-- OPD -->
+  <section id="opd" class="stage-section">
+    <h2>OPD - Outpatient Department</h2>
+    <ul>
+      <li>Croom Background</li>
+      <li>Estimated Date of Admission / Surgery</li>
+      <li>Length of Stay</li>
+      <li>EIDO</li>
+      <li>Consent</li>
+      <li>Advice on Dental Check</li>
+      <li>Questionnaire for POA</li>
+      <li>Current Medication List</li>
+      <li>Discharge Plan - You will go home</li>
+    </ul>
+  </section>
+
+  <!-- POA -->
+  <section id="poa" class="stage-section">
+    <h2>POA - Pre-Operative Assessment</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=wg-2QAUgmrZ3NfHJ&amp;start=70" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
+    <ul>
+      <li>Identify your support person - What to bring to hospital</li>
+      <li>Dental health check</li>
+      <li>Going Home / At Home checklist</li>
+      <li>Current medication list</li>
+      <li>Medical history</li>
+      <li>Up-to-date appointments</li>
+      <li>Lifestyle: Diet / Alcohol / Smoking</li>
+      <li>Allergies</li>
+      <li>Blood thinners</li>
+      <li>HRT</li>
+      <li>Other services attending for pain management</li>
+      <li>Fasting information</li>
+      <li>Length of Stay (LOS)</li>
+      <li>Anaesthetic information</li>
+      <li>Discharge plan - you will go home</li>
+    </ul>
+  </section>
+
+  <!-- Admission -->
+  <section id="admission" class="stage-section">
+    <h2>Admission</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=ScoghKYjYZR-yI9_&amp;start=203" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
+    <ul>
+      <li>Contact person - name and phone number</li>
+      <li>Transport for day cases</li>
+      <li>Medical card</li>
+      <li>Health insurance</li>
+      <li>Ward routine and requirements</li>
+      <li>Journey to theatre video</li>
+      <li>What you need on the ward</li>
+      <li>Discharge plan - Home / Meals / Overnight</li>
+      <li>Own clothes and shoes (loose fitting - no slippers)</li>
+      <li>Dressing gown</li>
+      <li>Visiting times</li>
+      <li>Treatment</li>
+      <li>Transport home</li>
+      <li>Medications</li>
+      <li>Fasting on admission</li>
+      <li>Food allergies</li>
+      <li>Discharge by 11:00 - Day room etc.</li>
+      <li>Uniforms / Staff grades</li>
+    </ul>
+  </section>
+
+  <!-- Discharge -->
+  <section id="discharge" class="stage-section">
+    <h2>Discharge</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=IheUnzHBBNo69t1a&amp;start=330" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
+    <ul>
+      <li>Lift arranged for discharge day</li>
+      <li>Prescription</li>
+      <li>Follow-up appointment</li>
+      <li>Pain killers</li>
+      <li>Exercises</li>
+      <li>Contact information</li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Orthopaedic Hospital - Patient Education</p>
+  </footer>
+
+  <script>
+    function showStage(stageId) {
+      const sections = document.querySelectorAll('.stage-section');
+      sections.forEach(section => section.classList.remove('active'));
+
+      const selected = document.getElementById(stageId);
+      if (selected) {
+        selected.classList.add('active');
+        selected.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  </script>
+
+</body>
+</html>
