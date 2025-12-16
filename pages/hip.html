@@ -8,7 +8,7 @@
 
   <style>
     .stage-menu {
-      max-width: 900px;
+      max-width: 1000px;
       margin: 2rem auto;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -42,139 +42,674 @@
     .stage-section.active {
       display: block;
     }
+
+    .stage-button.active {
+      background-color: #022e4c;
+      box-shadow: inset 0 0 0 2px #ffffff;
+    }
   </style>
 </head>
 <body>
 
   <header class="header">
-    <h1>Hip Replacement</h1>
+    <h1 style="font-size: 45px;">Hip Replacement</h1>
     <p>Supporting you through every stage of your journey</p>
   </header>
 
   <nav class="nav">
-    <a href="../index.html">Home</a>
-    <a href="knee.html">Knee Replacement</a>
-    <a href="shoulder.html">Shoulder Replacement</a>
+    <a href="../index.html" style="font-size: 20px;">Home</a>
+    <a href="knee.html" style="font-size: 20px;">Knee Replacement</a>
+    <a href="hip.html" style="font-size: 20px; background-color: #005ea5; color: #fff; border-radius: 3px;">Hip Replacement</a>
+    <a href="shoulder.html" style="font-size: 20px;">Shoulder Replacement</a>
   </nav>
 
   <main class="hero">
     <h2>What is a Hip Replacement?</h2>
-    <p>
-      A hip replacement is a surgical procedure where a damaged hip joint is 
-      replaced with an artificial one to reduce pain and improve mobility.
+    <h4>
+      Hip replacement surgery removes damaged parts of the hip and replaces 
+      them with artificial parts to relieve pain and improve movement.
+    </h4>
+    <div class="media-row1">
+      <img src="../assets/images/hip_replacement.jpg" alt="Hip Replacement Diagram" width="500" />
+      <p style="text-align: justify; margin: 0; height: 100%;">In hip replacement surgery, the surfaces of the joint and damaged ends of the bones are replaced with metal and plastic parts. The goal of the surgery is to repair the hip to function similarly to a normal joint.
+      <br></br>
+      After hip replacement, it takes time for the hip to heal, and it can take at least 3 months for the swelling and skin discolouration to settle. The hip will continue to improve for up to one year after the operation, as the pain lessens and movement improves.
+      </p>
+    </div>
+    <br>
+  <div class="video-aims-row">
+    <div class="video-wrapper">
+      <iframe
+        src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=Cw-xTwsbFJoaFUHA"
+        title="YouTube video player"
+        allowfullscreen>
+      </iframe>
+    <p style="text-align:center; font-size: 0.9rem;">
+      *Note: the video above is a general joint replacement video.
     </p>
-    <iframe width="560" height="315" 
-    src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=Cw-xTwsbFJoaFUHA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-    </iframe>
-    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
-  </main>
-
-  <!-- Clickable stage menu -->
-  <div class="stage-menu">
-    <div class="stage-button" onclick="showStage('opd')">OPD</div>
-    <div class="stage-button" onclick="showStage('poa')">POA</div>
-    <div class="stage-button" onclick="showStage('admission')">Admission</div>
-    <div class="stage-button" onclick="showStage('discharge')">Discharge</div>
   </div>
 
-  <!-- OPD -->
-  <section id="opd" class="stage-section">
-    <h2>OPD - Outpatient Department</h2>
-    <ul>
-      <li>Croom Background</li>
-      <li>Estimated Date of Admission / Surgery</li>
-      <li>Length of Stay</li>
-      <li>EIDO</li>
-      <li>Consent</li>
-      <li>Advice on Dental Check</li>
-      <li>Questionnaire for POA</li>
-      <li>Current Medication List</li>
-      <li>Discharge Plan - You will go home</li>
-    </ul>
+  <section class="aims-section">
+    <h2>Aim of Total Hip Replacement Surgery</h2>
+    <p style="text-align: justify;">• Relieve pain</p>
+    <p style="text-align: justify;">• Restore any loss of function to your hip</p>
+    <p style="text-align: justify;">• Correct a limp (with physiotherapy)</p>
+    <p style="text-align: justify;">• Improve your quality of life</p>
+  </section>
+  </div>
+  </main>
+  
+  <h1 style="text-align: center;">Select where you are in your replacement journey</h1>
+    <!-- Clickable stage menu -->
+    <div class="stage-menu">
+      <div class="stage-button" onclick="showStage('opd')">OPD</div>
+      <div class="stage-button" onclick="showStage('questionnaire')">Questionnaire</div>
+      <div class="stage-button" onclick="showStage('poa')">POA</div>
+      <div class="stage-button" onclick="showStage('admission')">Admission</div>
+      <div class="stage-button" onclick="showStage('discharge')">Discharge</div>
+      <div class="stage-button" onClick="showStage('precautions')">Precautions</div>
+    </div>
+    
+    <!-- OPD -->
+    <section id="opd" class="stage-section">
+      <h2>OPD - Outpatient Department</h2>
+        <details class="accordion">
+          <summary>Croom Background</summary>
+          <div class="accordion-content">
+            <p>
+              Croom Orthopaedic Hospital in County Limerick traces its origins back to a workhouse and infirmary designed by George Wilkinson that opened on the site in 1852. After reopening as Limerick County Hospital in 1924, it became a specialist orthopaedic centre in 1956, one of the first in Ireland, focusing on bone and joint care. Over the decades it has continued to modernise and expand, most recently with major theatre and ward upgrades aimed at improving surgical capacity and services for orthopaedics, pain management and rheumatology. </p>
+              <br>
+
+              <p>
+              Recent and ongoing developments at Croom Orthopaedic Hospital focus on major infrastructure, clinical service expansion and improved patient care delivery.
+              </p><br>
+
+              <p>A new state-of-the-art ward block (the Maigue Unit) with 24 single-room ensuite beds* has been completed to enhance inpatient comfort and capacity. 
+              </p><br>
+            
+              <p>A €15 million theatre suite comprising four new operating theatres, a Sterile Services Department, reception and recovery areas has been opened, substantially increasing surgical capacity and allowing a broader range of procedures to be carried out locally.
+              </p><br>
+
+              <p>The expanded theatre capacity has enabled the establishment of an ambulatory trauma service that accepts trauma patients transferred from University Hospital Limerick, helping to free up capacity there. 
+              </p><br>
+
+              <p>A Pain Management Centre has been developed through refurbishment of older facilities, significantly reducing waiting times for pain assessment and intervention services.
+              </p><br>
+
+              <p>Overall staffing at Croom has grown significantly, with a doubling of consultant surgeons since 2020 and expanded teams across medical, nursing and allied health roles.
+              </p>
+              <br> 
+              <p>The developments have contributed to reductions in outpatient and inpatient waiting lists and support expanded activity in orthopaedics, rheumatology and other specialties, including day-case vascular, ENT and maxillofacial surgery. 
+              </p><br>
+
+              <p>These investments, supported by national funding and contributions from partners such as the Mid-Western Hospitals Development Trust and JP McManus Pro-Am, aim to establish Croom as a modern centre of excellence for orthopaedic and related services in the Mid-West. 
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary>Estimated Date of Admission / Surgery</summary>
+          <div class="accordion-content">
+            <p>
+              Given at OPD/Rooms
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary>Length of Stay</summary>
+          <div class="accordion-content">
+            <p>
+              Your length of stay will be 2-3 days in the hospital after your surgery. It is a good idea at this point to review if you need to make temporary changes. Simple steps such as having someone with you for the first few days may be helpful. If you envisage diffculites, then please highlight these at your POA appointment.  This will be guided by the team taking care of you after your surgery. 
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion">
+          <summary>Consent</summary>
+          <div class="accordion-content">
+            <p>
+              Consent means you understand your treatment and agree to it. Before any test, procedure or surgery, staff must explain what it involves, why it is recommended, the benefits, the risks, and any reasonable alternatives. You have the right to ask questions and to take time to decide.
+
+              You may withdraw consent at any time, even after signing a form. For children or adults who cannot consent themselves, a parent, guardian or decision-support arrangement may be involved according to Irish law.
+
+              No treatment should be given without your informed agreement unless it is an emergency and you are unable to communicate your wishes.
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion" style="background-color: #a5e8f7;">
+          <summary><b>Advice on dental check</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+            <p>
+              HSE Mid-West
+              <p>
+              <br>
+
+              <p>
+              Croom Orthopaedic Hospital
+              </p>
+              <br>
+
+              <p>
+              Dental fit Letter before Joint Replacement surgery
+              </p>
+              <br>
+
+              <p><b>Why is dental fit letter needed?</b></p>
+              <br>
+
+              <p>
+              Before you can be scheduled for your replacement surgery (arthroplasty), it is important that your mouth and teeth are free from infection. Any untreated dental problems—such as gum disease, abscesses, or tooth decay—can allow bacteria to enter your bloodstream and travel to your new joint. This can lead to a serious infection in your artificial joint, which can be very difficult to treat and may require further surgery.
+              </p><br>
+
+              <p><b>What is a dental fit letter?</b></p>
+              <br>
+
+              <p>
+              Dental fit letter or certificate from your dentist confirming that your mouth and teeth are healthy and that there are no active infections or dental issues that could increase your risk of joint infection after surgery. Your dentist will perform a routine check-up and may take X-rays if needed. If any dental treatment is required, it must be completed before your joint replacement surgery can be booked.
+              </p><br>
+
+              <p><b>When should I see my dentist?</b></p>
+              <br>
+
+              <p>
+              You should arrange an appointment with your dentist as soon as possible after being listed for surgery or once advised by your orthopaedic team. It can take several weeks to complete dental treatment, so early review helps to avoid delays in scheduling your operation.
+              </p><br>
+
+              <p>
+              <b>What do I need to bring?</b>
+              </p><br>
+
+              <p>Please ask your dentist to provide a written dental fit certificate or letter confirming that: - You have been examined and/or - There are no active dental infections or problems requiring treatment. This document must be sent to Pre op Assessment before a surgery date can be confirmed.
+              </p><br>
+
+              <p><b>Key points to remember</b>
+              </p><br>
+
+              <p>- A healthy mouth reduces your risk of joint infection.</p> 
+              <p>- You must have dental cert/ letter before surgery can be booked.</p> 
+              <p>- Delays in obtaining cert/letter will delay your surgery date.</p> 
+              <p>- Continue to maintain good oral hygiene before and after your surgery.</p>
+              <br>
+
+              If you have any questions about this requirement, please contact: 
+              <p>Pre-op assessment Department Phone: [061 585528/585527] Email: preopassessmentcroom@hse.ie</p>
+            </p>
+          </div>
+        </details>
+
+        <details class="accordion" style="background-color: #a5e8f7;">
+          <summary><b>Current Medication List</b></summary>
+
+          <div class="accordion-content" style="background-color: #fff; padding: 10px;">
+          <iframe 
+            id="medicationPdf"
+            src="/assets/files/my-medicine-list.pdf"
+            title="My Medication List"
+            height="550"
+            width="800"
+          ></iframe>
+
+        </div>
+        </details>
+
+        <details class="accordion">
+          <summary>Discharge Plan - You will go home</summary>
+          <div class="accordion-content">
+            <p>
+              Physio
+            </p>
+          </div>
+        </details>
   </section>
 
+  <!-- Questionnaire -->
+  <section id="questionnaire" class="stage-section">
+    <h2>Questionnaire</h2>
+
+  </section>
+  
   <!-- POA -->
   <section id="poa" class="stage-section">
     <h2>POA - Pre-Operative Assessment</h2>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=wg-2QAUgmrZ3NfHJ&amp;start=70" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
-    <ul>
-      <li>Identify your support person - What to bring to hospital</li>
-      <li>Dental health check</li>
-      <li>Going Home / At Home checklist</li>
-      <li>Current medication list</li>
-      <li>Medical history</li>
-      <li>Up-to-date appointments</li>
-      <li>Lifestyle: Diet / Alcohol / Smoking</li>
-      <li>Allergies</li>
-      <li>Blood thinners</li>
-      <li>HRT</li>
-      <li>Other services attending for pain management</li>
-      <li>Fasting information</li>
-      <li>Length of Stay (LOS)</li>
-      <li>Anaesthetic information</li>
-      <li>Discharge plan - you will go home</li>
-    </ul>
-  </section>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=wg-2QAUgmrZ3NfHJ&amp;start=71" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p style="text-align: center;">*Note: the video above is a general joint replacement video,</p> 
+    <p style="text-align: center;">not all details in the video will apply to your replacement journey.</p>
 
+    <details class="accordion">
+          <summary>Identify your support person - What to bring to hospital</summary>
+          <div class="accordion-content">
+            <ul>
+              <li>Loose fitting night and day wear. You will need loose comfortable clothing to wear home to allow swelling following your surgery.</li>
+              <li>Dressing gown, underwear and socks</li>
+              <li>Flat supportive shoes. no slippers, no flip flops or no crocs</li>
+              <li>Toiletry bag, soap, flannel, toothpaste, toothbrush, hand wipes, brush/comb, shaving equipment, dry shampoo, lip balm, deodorant, tissues and towel.</li>
+              <li>Books, puzzle books or magazines</li>
+              <li>Headphones if you want to listen to music on your phone</li>
+              <li>Mobile phone and charger</li>
+              <li>Hearing aids, glasses, dentures, denture pot (if you use any of these regularly)</li>
+              <li> Your usual medications in their original boxes. Let the nursing staff know that you have brought them so that they can be held in a safe place for you while you are in hospital and they will be returned on your discharge.</li>
+              <li>Any relevant medical devices like inhalers or CPAP machines</li>
+              <li>Any snacks or drinks that you like to aid your recovery.</li>
+              </ul>
+              <br>
+          <p>Don't bring any valuables (cash/ jewellery) or bank cards. The hospital cannot be held responsible for your valuables.</p>
+          </div>
+        </details>
+    <ul>
+
+    <details class="accordion" style="background-color: #a5e8f7;">
+        <summary><b>Dental health check</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+          <p>
+            Please bring the letter from the dentist with you to your appointment for our information. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Going Home / At Home checklist</summary>
+        <div class="accordion-content">
+          <ul>
+            <li>Arranged Transport to and from the hospital</li>
+            <li>Prepared the home environment for recovery</li>
+            <li>Discussed any additional needs with the Orthopeadic Team at OPD or POA</li>
+            <li>Asked a friend or family member to help</li>
+            <li>Sourced assitive aids and suitable seating for Recovery</li>
+            <li>Made any arrangements for your meals if required</li>
+          </ul>
+        </div>
+    </details>
+
+    <details class="accordion" style="background-color: #a5e8f7;">
+        <summary><b>Current medication list</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+          <p>
+            Please bring your list of medication with you to your appointment
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion" style="background-color: #a5e8f7;">
+        <summary><b>Medical History</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+          <p>
+            It is vitally important you tell us of any and all medical or surgical issues you have had in the past. If you are unsure your GP can provide details from their system. If you are in active treatment or seeing a Consultant / Specialist you may need a detailed letter for our information, but we will advise you of this if required. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Lifestyle: Diet / Alcohol / Smoking</summary>
+        <div class="accordion-content">
+          <ul>
+            <li>Proper preparation is key to a successful surgery and recovery. Focus on these areas to optimize your diet.</li>
+            <li>Healthy Diet</li>
+            <li>Eat a balanced diet with friuts, vegetables, lean proteins and whole grains</li>
+            <li>Maintain a healthy weight to reduce joint stress</li>
+            <li>Ensure adequate iron and vitamin intake</li>
+            <li>Exercise</li>
+            <li>Engage in low impact actvities like walking and swimming</li>
+            <li>Strengthen leg and core muscles</li>
+            <li>Practice joint flexibility exercises</li>
+            <li>Smoking Cessation</li>
+            <li><b>Stop Smoking at least 6 weeks prior to surgery</b></li>
+            <li>Smoking increases infection risks and delays healing</li>
+            <li>Seek support from Cessation Programmes. The following link will provide you with information to help you to stop. </li>
+            <li>Alcohol Reduction</li>
+            <li>Limit Alcohol intake before surgery</li>
+            <li>Alcohol can interfere with anesthesia and recovery</li>
+          </ul>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Allergies</summary>
+        <div class="accordion-content">
+          <p>
+            Please tell us if you have any known drug allergies including reactions to common medicines such as antiobitoitcs, aspririn, codenine or any anaesthetic. Also inform us if you have an allergy to latex, natural rubber. Your GP maybe be able to assist if you are unsure.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Blood Thinners</summary>
+        <div class="accordion-content">
+          <p>
+            If you are on any medications that thins your blood it is very important you highlight this at your POA appointment. This will be reviewed by our team and you will be provided with specific advice at POA or by your Consultant / GP
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>HRT</summary>
+        <div class="accordion-content">
+          <p>
+            If you are on any hormone replacement medications it is very important you highlight this at your POA appointment. This will be reviewed by our team and you will be provided with specific advice at POA or by your Consultant / GP
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Other services attending for pain management</summary>
+        <div class="accordion-content">
+          <p>
+            Physio
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Fasting Information</summary>
+        <div class="accordion-content">
+          <p>
+            Our team will outline the fasting requirements for your admission along with the medications to take before surgery. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Discharge Plan - You will go home</summary>
+        <div class="accordion-content">
+          <p>
+            Physio
+          </p>
+        </div>
+    </details>
+  </section>
+  
   <!-- Admission -->
   <section id="admission" class="stage-section">
     <h2>Admission</h2>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=ScoghKYjYZR-yI9_&amp;start=203" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
-    <ul>
-      <li>Contact person - Name and phone number</li>
-      <li>Transport for Day Cases</li>
-      <li>Medical Card</li>
-      <li>Health Insurance</li>
-      <li>Ward routine and requirements</li>
-      <li>Journey to theatre video</li>
-      <li>What you need on the ward</li>
-      <li>Discharge plan - Home / Meals / Overnight</li>
-      <li>Own clothes & shoes (loose fitting - no slippers)</li>
-      <li>Dressing gown</li>
-      <li>Visiting times</li>
-      <li>Treatment</li>
-      <li>Transport home</li>
-      <li>Medications</li>
-      <li>Fasting on admission</li>
-      <li>Food allergies</li>
-      <li>Discharge by 11:00 - Day room etc.</li>
-      <li>Uniforms / Staff grades</li>
-    </ul>
-  </section>
+    <p style="text-align: center;">*Note: the video above is a general joint replacement video,</p> 
+    <p style="text-align: center;">not all details in the video will apply to your replacement journey.</p>
+    
+    <details class="accordion">
+      <summary>Contact person - name and phone number</summary>
+        <div class="accordion-content">
+          <p>
+            Please provide a name and phone number of somebody who we can contact if required on admission. 
+          </p>
+        </div>
+    </details>
 
+    <details class="accordion">
+      <summary>Transport for day cases</summary>
+        <div class="accordion-content">
+          <p>
+            Some of our procedures will be days cases, and you will be informed of this at OPD or POA. It is vital you have someone to drop you off an pick you up on the afternoon. Your procedure may be cancelled if this is not in place.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Medical card</summary>
+        <div class="accordion-content">
+          <p>
+            Please ensure you bring your medical card details with you on admission. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Health insurance</summary>
+        <div class="accordion-content">
+          <p>
+            Please ensure you bring your health insurance details with you on admission. Ensure you are covered for the procedure with your insurer. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Ward routine and requirements</summary>
+        <div class="accordion-content">
+          <p>
+            Both our inpatient wards have similar routines.</p> 
+            <br>
+
+            <p>
+            Meals are provided at 8:00, 12:30 and 16:30 each day. Along with this there are multiple rounds where drinks and snacks are offered. There is always a choice of meals, and this will be collected by our catering team each day. If you have any specific dietary requirements, please let our staff know. </p>
+            <br>
+
+            <p>There are various drugs rounds day and night to with your medications, including pain killers. However, if at any point you require pain relief, please let our staff know and they can assist. </p> 
+            <br>
+
+            <p>The therapy teams will visit you as required to help you recover. They will tell you how often they will visit to complete your treatment.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>What you need on the ward</summary>
+        <div class="accordion-content">
+          <p>
+            As your stay will only be a few days, you may find it helpful to bring a small number of items with you such as: </p>
+            <br>
+            <ul>
+              <li>Day Clothes - Comfortable and loose fitting</li>
+              <li>Night wear and a dressing gown</li>
+              <li>Supportive shoes</li>
+              <li>Toiletries - Toothbrush, toothpaste, soap, deodorant, hairbrush etc.</li> 
+              <li>Any walk aids</li>
+              <li>Any glasses, hearing aids and dentures</li> 
+              <li>Mobile Phones with a charger</li>
+            </ul>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Own clothes and shoes (loose fitting - no slippers)</summary>
+        <div class="accordion-content">
+          <p>
+            To help with your recovery, we encourage you to bring: </p>
+            <br>
+
+            <ul>
+              <li>Comfortable day clothes (not pyjamas)</li>
+              <li>Supportive shoes (not slippers)</li>
+            </ul> 
+            <br>
+
+            <p>Wearing your own clothes and shoes can: </p>
+            <br>
+
+            <ul>
+              <li>Make you feel more comfortable and independent</li>
+              <li>Support safe movement and mobility</li>
+              <li>Aid your overall recovery</li>
+            </ul>
+            <br>
+
+          <p>If you have any questions, please ask a member of our team.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Dressing gown</summary>
+        <div class="accordion-content">
+          <p>
+            For your journey to theatre for your comfort, please bring in a dressing gown. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Visiting times</summary>
+        <div class="accordion-content">
+          <p>
+            We welcome visitors to Croom during your stay with us. We ask visitors to respect the times of:</p>
+            <br>
+            <p>2pm to 4pm</p>
+            <p>6pm to 9pm</p>
+            <br>
+            <p>We ask that no more then 2 vistors attend at a time. Unfortunately childen are not allowed to visit the hospital.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Medications</summary>
+        <div class="accordion-content">
+          <p>
+            The majority of your medications will be provided while you are an inpatient. If you have brought your own, please refrain from taking them without the permission of the clinical staff
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Fasting on admission</summary>
+        <div class="accordion-content">
+          <p>
+            Please refrain from eating any solid food from 12 midnight the night before your surgery. You can take sips of water right up until you are called for surgery, but no more the 250mls, or a small cup, an hour. We encouraage you to do so as it will aid your recovery and may reduce nausea. However, avoid any milk and milk containing drinks, fruit juice containing pulp. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Food allergies</summary>
+        <div class="accordion-content">
+          <p>
+            If you have any food allergies, please let our catering team know on the ward and we are happy to offer you some alternative choices.
+          </p>
+        </div>
+    </details>
+  </section>
+  
   <!-- Discharge -->
   <section id="discharge" class="stage-section">
     <h2>Discharge</h2>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/nDGkPD5ObqQ?si=IheUnzHBBNo69t1a&amp;start=330" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <p>*Note: the video above is a general joint replacement video, not all details in the video will apply to your replacement journey.</p>
-    <ul>
-      <li>Lift arranged for discharge day</li>
-      <li>Prescription</li>
-      <li>Follow-up appointment</li>
-      <li>Pain killers</li>
-      <li>Exercises</li>
-      <li>Contact information</li>
-    </ul>
+    <p style="text-align: center;">*Note: the video above is a general joint replacement video,</p> 
+    <p style="text-align: center;">not all details in the video will apply to your replacement journey.</p>
+
+    <details class="accordion" style="background-color: #a5e8f7;">
+        <summary><b>Lift arranged for discharge day</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+          <p>
+            Our aim is to have you discharged in the morning, before 11, so please have a lift arranged with a friend or family member.  You may be asked to sit in our discharge area while we finalise your discharge.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Prescription</summary>
+        <div class="accordion-content">
+          <p>
+          You will be provided with a prescrition for any new or changed medications on discharge. It is important you know what each medicine is for, how and when to take it, and any problems to watch out for.
+          </p>
+          <br>
+          <p>Ask your nurse for a copy of the 'My Medicines' Form.</p><br>
+          <p>For repeat prescriptions, contact your GP.</p><br>
+          <p>Your pharmacist can advise on medications after discharge.
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Follow-up appointment</summary>
+        <div class="accordion-content">
+          <p>
+            If you need a follow up appointment in the hospital, we will send you your follow-up appointment details in the post. Typlically you are seen 6 weeks after your procedure. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Pain killers</summary>
+        <div class="accordion-content">
+          <p>
+            Managing your pain is very important for your recovery. The team looking after you will provide you with a prescrition of pain medication to help with this. If this is not enough please contact your GP. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion" style="background-color: #a5e8f7;">
+        <summary><b>Exercises</b></summary>
+          <div class="accordion-content" style="background-color: rgb(255, 255, 255);">
+          <p>
+            Your Physiotherapist will outline the excerices you need to complete and how often you need to complete them. It maybe beneifical to have an appointment with a private or community physiotherpaist on your return home to ensure you are making the correct progress and offer support. 
+          </p>
+        </div>
+    </details>
+
+    <details class="accordion">
+      <summary>Contact information</summary>
+        <div class="accordion-content">
+          <p>
+            If you have any questions or concerns when you get home please ring the hospital on 061
+          </p>
+        </div>
+    </details>
   </section>
+  
+  <section id='precautions' class="stage-section">
+    <h2>Hip Precautions after Your Total Hip Replacement</h2>
+    <p>It is very important that you do your exercise programme to make sure that your muscles are strong enough to prevent your new hip from dislocating. It is also very important that you <b>AVOID</b> the following movements.</p>
+    <br>
 
-  <footer class="footer">
-    <p>© 2025 Orthopaedic Hospital - Patient Education</p>
-  </footer>
+    <p><b>AVOID:</b></p>
+    <br>
 
-  <script>
-    function showStage(stageId) {
-      const sections = document.querySelectorAll('.stage-section');
-      sections.forEach(section => section.classList.remove('active'));
+    <img src="../assets/images/crossleg.png" alt="Crossing Legs Illustration" width="300" />
+    <p>Crossing your legs while lying, sitting or standing (ankles and knees).</p>
+    <br>
 
-      const selected = document.getElementById(stageId);
-      if (selected) {
-        selected.classList.add('active');
-        selected.scrollIntoView({ behavior: "smooth" });
-      }
+    <img src="../assets/images/bend-over.png" alt="Bending Hip Illustration" width="300" />
+    <p>Bending your hip past 90° in standing or sitting (i.e., keep your hip above the level of your knee).</p>
+    <br>
+
+    <img src="../assets/images/inwards.png" alt="Inwards Leg Illustration" width="300" />
+    <p>Letting the foot of your operated leg fall out to the side or inwards.</p>
+</section>
+
+<footer class="footer">
+  <p>© 2025 Orthopaedic Hospital - Patient Education</p>
+</footer>
+
+<script>
+  function showStage(stageId) {
+    const sections = document.querySelectorAll('.stage-section');
+    const buttons = document.querySelectorAll('.stage-button');
+    const selected = document.getElementById(stageId);
+
+    const isAlreadyOpen = selected.classList.contains('active');
+
+    // Close everything
+    sections.forEach(section => section.classList.remove('active'));
+    buttons.forEach(btn => btn.classList.remove('active'));
+
+    // If it was NOT open, open it
+    if (!isAlreadyOpen) {
+      selected.classList.add('active');
+
+      // Highlight the corresponding button
+      document
+        .querySelector(`.stage-button[onclick*="${stageId}"]`)
+        .classList.add('active');
+
+      selected.scrollIntoView({ behavior: "smooth" });
     }
-  </script>
+  }
+</script>
+
+<script>
+  const accordions = document.querySelectorAll('.accordion');
+
+  accordions.forEach(acc => {
+    acc.addEventListener('toggle', () => {
+      if (acc.open) {
+        accordions.forEach(other => {
+          if (other !== acc) {
+            other.removeAttribute('open');
+          }
+        });
+      }
+    });
+  });
+</script>
 
 </body>
 </html>
