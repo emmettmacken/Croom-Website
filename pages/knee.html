@@ -670,6 +670,32 @@
 
 <script>
   function showStage(stageId) {
+    const sections = document.querySelectorAll('.stage-section');
+    const buttons = document.querySelectorAll('.stage-button');
+    const selected = document.getElementById(stageId);
+
+    const isAlreadyOpen = selected.classList.contains('active');
+
+    // Close everything
+    sections.forEach(section => section.classList.remove('active'));
+    buttons.forEach(btn => btn.classList.remove('active'));
+
+    // If it was NOT open, open it
+    if (!isAlreadyOpen) {
+      selected.classList.add('active');
+
+      // Highlight the corresponding button
+      document
+        .querySelector(`.stage-button[onclick*="${stageId}"]`)
+        .classList.add('active');
+
+      selected.scrollIntoView({ behavior: "smooth" });
+    }
+  }
+</script>
+
+<script>
+  function showStage(stageId) {
       const sections = document.querySelectorAll('.stage-section');
       sections.forEach(section => section.classList.remove('active'));
       
